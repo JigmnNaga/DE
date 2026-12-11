@@ -6,7 +6,7 @@
 
 - 형식: SVG
 - 디자인 도구: Figma
-- 아이콘 개수: 61개
+- 아이콘 개수: 62개
 - 용도: 프론트엔드 UI 구현에 필요한 아이콘 리소스 제공
 
 ## 2. 아이콘 목록
@@ -45,6 +45,7 @@
 | ic_delete_outline.svg | 프로필 사진 삭제 |
 | ic_photo_camera.svg | 카메라로 촬영 |
 | ic_photo_library.svg | 앨범에서 선택 |
+| ic_refresh.svg | 통계 오류 시 새로고침 |
 | kakaotalk.svg | 카카오톡 관련 기능 |
 | late_arrival.svg | 지각 표시 |
 | leave_meeting.svg | 약속방 나가기 |
